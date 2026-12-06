@@ -1,5 +1,5 @@
 # Vince Evan D. Bobila
-class song:
+class Song:
     def title(self):
         self.title = title
     def artist(self):
@@ -11,4 +11,4 @@ class song:
     def genre(self):
         self.genre = genre
     def __str__(self):
-        return f" {
+        return 
