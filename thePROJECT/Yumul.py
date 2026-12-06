@@ -20,8 +20,9 @@ class MusicPlaylist:
     def removeByTitle(self, title):
         for i in range(len(self.musicList)):
             if self.musicList[i].title == title:
-                return self.musicList[i]
-                self.musicList.pop[i]
+                songHolder = self.musicList[i]
+                remove(self.musicList[i])
+                return songHolder
         return None
 
     def count(self):
