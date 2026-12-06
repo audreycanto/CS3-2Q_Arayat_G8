@@ -2,20 +2,27 @@
 from Vince import Music
 
 class MusicPlaylist:
-    def __init__(self, ):
+    def __init__(self):
+        self.musicList = []
 
+    def add(self, music):
+        self.musicList.append(music)
 
-    def add(self):
-
-
-    def getByTitle(self):
-
-
+    def getByTitle(self, title):
+        for i in range(len(self.musicList)):
+            if self.musicList[i].title == title:
+                return self.musicList[i]
+        return None
+        
     def getAll(self):
+        return self.musicList
 
-
-    def removeByTitle(self):
-
+    def removeByTitle(self, title):
+        for i in range(len(self.musicList)):
+            if self.musicList[i].title == title:
+                return musicList[i]
+                self.musicList.pop[i]
+        return None
 
     def count(self):
-
+        return len(self.musicList)
