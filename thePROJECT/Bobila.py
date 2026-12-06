@@ -1,5 +1,5 @@
 # Vince Evan D. Bobila
-class Song:
+class Music:
     def title(self):
         self.title = title
     def artist(self):
