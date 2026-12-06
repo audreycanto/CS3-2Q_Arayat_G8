@@ -11,4 +11,4 @@ class Song:
     def genre(self):
         self.genre = genre
     def __str__(self):
-        return 
+        return f"{self.title} - {self.artist}"
