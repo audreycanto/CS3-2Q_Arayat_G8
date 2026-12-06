@@ -21,7 +21,7 @@ class MusicPlaylist:
         for i in range(len(self.musicList)):
             if self.musicList[i].title == title:
                 songHolder = self.musicList[i]
-                remove(self.musicList[i])
+                self.musicList.remove(self.musicList[i])
                 return songHolder
         return None
 
